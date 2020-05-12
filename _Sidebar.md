@@ -3,3 +3,4 @@
 * development
   * [MariaDB](https://github.com/krtvand/wiki/wiki/MariaDB)
   * [Docker](https://github.com/krtvand/wiki/wiki/Docker)
+  * [DB transactions](https://github.com/krtvand/wiki/wiki/db_transactions.md)
