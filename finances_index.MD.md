@@ -1,0 +1,14 @@
+### Usefull resources and tools
+
+* Центр раскрытия корпоративной информации: E-disclosure
+* Сервисы для выбора акций РФ: Blackterminal, FinanceMarker, Тезис (Tezis), Conomy, Смартлаб
+* Скринеры акций США: Finviz, Yahoo Finance, Stockwatcher, Marketwatch
+* Подборка прогнозов от аналитиков: ИнвестИдеи
+* Дивиденды: дивидендный календарь УК Доходъ, InvestMint, Dividend.com
+* Анализ графиков онлайн: TradingView, Investing
+* Облигации: Rusbonds, InvestFunds, УК Доходъ, Смартлаб
+* Скринеры ETF: RusEtfs, ETF.com, ETF Database
+* Скринеры REIT в США: Nareit, Reitscreener
+* Учет портфелей: Intelinvest, Capitalgains.ru, Portfolio Charts, Portfolio Vizualiser
+
+### [ETF](https://github.com/krtvand/wiki/wiki/ETF)
