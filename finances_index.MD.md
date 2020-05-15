@@ -3,6 +3,7 @@
 * Центр раскрытия корпоративной информации: E-disclosure
 * Рейтинговые агенства:
   * [АКРА](https://www.acra-ratings.ru/)
+  * [Эксперт](https://www.raexpert.ru/)
 * Сервисы для выбора акций РФ: Blackterminal, FinanceMarker, Тезис (Tezis), Conomy, Смартлаб
 * Скринеры акций США: Finviz, Yahoo Finance, Stockwatcher, Marketwatch
 * Подборка прогнозов от аналитиков: ИнвестИдеи
