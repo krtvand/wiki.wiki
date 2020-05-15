@@ -6,7 +6,11 @@
 * Подборка прогнозов от аналитиков: ИнвестИдеи
 * Дивиденды: дивидендный календарь УК Доходъ, InvestMint, Dividend.com
 * Анализ графиков онлайн: TradingView, Investing
-* Облигации: Rusbonds, InvestFunds, УК Доходъ, Смартлаб
+* Облигации: 
+  * Rusbonds, 
+  * [InvestFunds](https://investfunds.ru/), 
+  * УК Доходъ, 
+  * Смартлаб
 * Скринеры ETF: RusEtfs, ETF.com, ETF Database
 * Скринеры REIT в США: Nareit, Reitscreener
 * Учет портфелей: Intelinvest, Capitalgains.ru, Portfolio Charts, Portfolio Vizualiser
