@@ -15,7 +15,7 @@
   * УК Доходъ, 
   * Смартлаб
 * Скринеры ETF: 
-  * [rusetfs](rusetfs.com), 
+  * [rusetfs](https://rusetfs.com), 
   * ETF.com, 
   * ETF Database
 * Скринеры REIT в США: Nareit, Reitscreener
