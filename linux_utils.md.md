@@ -1,0 +1,42 @@
+### rsync
+[source](https://www.linuxtechi.com/rsync-command-examples-linux/)
+Some of the commonly used options in rsync command are listed below:
+
+* -v, –verbose                             Verbose output
+* -q, –quiet                                  suppress message output
+* -a, –archive                              archive files and directory while synchronizing ( -a equal to following options -rlptgoD)
+* -r, –recursive                           sync files and directories recursively
+* -b, –backup                              take the backup during synchronization
+* -u, –update                              don’t copy the files from source to destination if destination files are newer
+* -l, –links                                   copy symlinks as symlinks during the sync
+* -n, –dry-run                             perform a trial run without synchronization
+* -e, –rsh=COMMAND            mention the remote shell to use in rsync
+* -z, –compress                          compress file data during the transfer
+* -h, –human-readable            display the output numbers in a human-readable format
+* --progress                                 show the sync progress during transfer
+
+Note : In rsync command -a option is used for archiving during the copy or sync and apart from archiving -a option is also used for followings:
+
+* recursively copy files and directory
+* copy symlinks as symlinks
+* preserve permissions
+* preserve group
+* preserve modification time
+* preserve ownership
+
+example:
+```
+[root@gateway ~]# rsync -zarvh --progress /home/pkumar/techi root@192.168.1.29:/opt
+root@192.168.1.29's password:
+…………………………………………………………
+techi/OTRS/
+techi/OTRS/Database-Selection-OTRS-Installation-CentOS7.jpg
+techi/OTRS/Install-OTRS-Accept-License.png
+techi/OTRS/Install-OTRS-CentOS7-RHEL7.jpg
+techi/OTRS/mysql-secure-installation-centos7-part2.jpg
+
+sent 34.85M bytes  received 2.65K bytes  6.34M bytes/sec
+total size is 37.77M  speedup is 1.08
+……………………………………………………………
+[root@gateway ~]#
+```
