@@ -1,5 +1,6 @@
 ### rsync
 [source](https://www.linuxtechi.com/rsync-command-examples-linux/)
+
 Some of the commonly used options in rsync command are listed below:
 
 * -v, –verbose                             Verbose output
