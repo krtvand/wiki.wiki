@@ -41,3 +41,33 @@ total size is 37.77M  speedup is 1.08
 ……………………………………………………………
 [root@gateway ~]#
 ```
+
+### Netcat
+Sending TCP/UDP packets using Netcat
+[source](https://help.ubidots.com/en/articles/937233-sending-tcp-udp-packets-using-netcat)
+##### Syntax
+```
+nc [-options] hostname port[s] [ports]
+nc -l -p port [-options] [hostname] [port]
+```
+
+Basic parameters
+* -l:  set the "listen" mode, waits for the incoming connections.
+* -p: local port
+* -u: set the UDP mode
+
+With Netcat your PC can be converted in a server, you want to begin as a server that listens at port 2399:
+
+```
+$ nc -l 2399
+```
+In addition, we can use the server to connect to the port (2399) recently opened, from the client side:
+```
+$ nc localhost 2399
+```
+With the connection established you are now able to write to the server from the client:
+```
+$ nc localhost 2399
+Hello Server
+```
+In the terminal where the server is running, your text files will appear seamlessly.
