@@ -4,7 +4,6 @@ Knowledge base
 
 ## Transactions
 
-
 ### ACID
 ACID (Atomicity, Consistency, Isolation, and Durability) - acronym for safety guarantees provided by transactions. Mostly a marketing term, because it doesn't describe certain requierments.
 
@@ -17,6 +16,13 @@ ACID (Atomicity, Consistency, Isolation, and Durability) - acronym for safety gu
 *Durability* - is the promise that once a transaction has committed successfully, any data it has written will not be forgotten, even if there is a hardware fault or the database crashes.
 
 ### Isolation levels
+
+#### Default isolation levels for RDBMS
+- MySQL - repeatable read
+- PostgreSQL - read committed
+
+#### Read uncommitted
+Уровень, имеющий самую плохую согласованность данных, но самую высокую скорость выполнения транзакций. Название уровня говорит само за себя — каждая транзакция видит незафиксированные изменения другой транзакции (феномен грязного чтения). Посмотрим какое влияние оказывают друг на друга такие транзакции.
 
 #### Read Committed
 
@@ -32,9 +38,16 @@ It makes two guarantees:
 
 ##### Implementing read committed
 preventing *dirty writes* - most commonly, databases  by using row-level locks.
-# TODO preventing *dirty reads* - most databases prevent dirty reads using the approach illustrated in
+
+preventing *dirty reads* - most databases prevent dirty reads using the approach illustrated in
 Figure 7-4: for every object that is written, the database remembers both the old com‐
 mitted value and the new value set by the transaction that currently holds the write
 lock. While the transaction is ongoing, any other transactions that read the object are
 simply given the old value. Only when the new value is committed do transactions
 switch over to reading the new value.
+
+#### Repeatable read
+Уровень, позволяющий предотвратить феномен неповторяющегося чтения. Т.е. мы не видим в исполняющейся транзакции измененные и удаленные записи другой транзакцией. Но все еще видим вставленные записи из другой транзакции. Чтение фантомов никуда не уходит.
+Как видно, феноменов неповторяющегося чтения и чтения фантомов не наблюдается. Как же так, ведь по умолчанию, repeatable read позволяет нам предотвратить только феномен неповторяющегося чтения?
+
+На самом деле в MySQL отсутствует эффект чтения фантомов для уровня repeatable read. И в PostgreSQL от него тоже избавились для этого уровня. Хотя в классическом представлении этого уровня, мы должны наблюдать этот эффект.
