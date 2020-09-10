@@ -1,3 +1,8 @@
+### Resources
+- Prep for the system design interview. [link](https://github.com/donnemartin/system-design-primer)
+- [LeetCode](https://leetcode.com/) questions, tasks from interviews
+
+
 ### Виды сортировок:
 https://habr.com/ru/post/188010/
 #### Нотация асимптотического роста
