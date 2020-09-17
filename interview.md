@@ -1,6 +1,23 @@
 ### Resources
 - Prep for the system design interview. [link](https://github.com/donnemartin/system-design-primer)
 - [LeetCode](https://leetcode.com/) questions, tasks from interviews
+- [System Design practice](https://tianpan.co/notes/2016-02-13-crack-the-system-design-interview)
+- [educative](https://www.educative.io/track/scalability-system-design-for-developers) good course with detail explanation of solutions 
+
+keep in mind: _What makes it interesting, though, and sets it apart from a coding or an algorithms interview, is that whatever solution you come up with during the interview is just a side effect. What we actually care about is the thought process behind your design choices._ [source](https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/)
+
+### System design interview questions with solutions
+#### Designing a URL shortener
+[solution_1](https://www.educative.io/courses/grokking-the-system-design-interview/m2ygV4E81AR) (preferable)  
+[solution_2](https://tianpan.co/notes/84-designing-a-url-shortener)  
+[solution_3](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/pastebin/README.md) (based on relational DB, not good for me)  
+Encode Url:
+- Choice 1. md5 from full url
+- Choice 2. Distributed Seq Id Generator. Id int number converted to base62 string
+
+Database. Storing urls.
+- MySQL(bad!)(10k qps, slow, no relation), 
+- KV (100k qps, MongoDB/HBase/Voldemort/Redis/Memcached)
 
 
 ### Виды сортировок:
