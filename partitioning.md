@@ -9,5 +9,3 @@ Can be used in:
 
 Cannot be used:
 - Mysql
-
-Cassandra is masterless
