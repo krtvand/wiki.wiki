@@ -1,4 +1,4 @@
-### [ETF](ETF)
+### [System design interview](system_design)
 
 ### Виды сортировок:
 https://habr.com/ru/post/188010/
