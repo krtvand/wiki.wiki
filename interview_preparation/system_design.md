@@ -54,9 +54,9 @@ Discuss potential solutions and trade-offs. Everything is a trade-off. Address b
 ##### Back-of-the-envelope calculations
 You might be asked to do some estimates by hand. Refer to the Appendix for the following resources:
 
-[Use back of the envelope calculations](http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html)
-[Powers of two table](https://github.com/donnemartin/system-design-primer#powers-of-two-table)
-[Latency numbers every programmer should know](https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know)
+- [Use back of the envelope calculations](http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html)
+- [Powers of two table](https://github.com/donnemartin/system-design-primer#powers-of-two-table)
+- [Latency numbers every programmer should know](https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know)
 
 
 ### System design interview questions with solutions
