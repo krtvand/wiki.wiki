@@ -27,6 +27,7 @@ Gather requirements and scope the problem. Ask questions to clarify use cases an
 - How many requests per second do we expect?
 - What is the expected read to write ratio?
 ##### Step 2: Create a high level design
+**Start with a simple solution first**
 Outline a high level design with all important components.
 
 Sketch the main components and connections
@@ -72,3 +73,41 @@ Encode Url:
 Database. Storing urls.
 - MySQL(bad!)(10k qps, slow, no relation), 
 - KV (100k qps, MongoDB/HBase/Voldemort/Redis/Memcached)
+
+
+#### Rate Limiting (local and distributed)
+[solution_1](https://www.youtube.com/watch?v=FU4WlwfS3G0)  
+Application need to reject requests from noisy neighbor.
+
+**Step 1: Outline use cases**
+- may be we can take Nginx? rate limiting can be archived with load balancer.
+- we need distributed or single host limiter?
+
+ 
+##### Step 3: Design core components
+- Rules manager. retrieve and store definitions of what we should throttle. each service can send rules via api or we can describe rules in config file.
+- Rate limiter (returns true/false for request)
+
+throttled requests can be queued and repeated later or discarded 
+
+##### Step 3.1 Rate limiting algorithm
+- Token bucket algorithm
+
+##### Step 3.2 how to integrate rate limiter with services?
+- as instrumentation library. Pros: Fast
+- as daemon. Pros: Programming language agnostic. own memory space 
+
+##### Step 3.3 possible problems
+- when we have a huge amount of users we should store buckets for each user in memory! we should clear unused.
+- in distributed limiter we can give network split.
+
+
+##### Step 4: Scale the design
+to scale rate limiter we should create distributed limiter. To archive this rate limiters should be able to talk to each other and share information about how many tokens consumed. But sharing data take time and we must forsee situations when updates from neighbors about consumed tokens are delayed and our bucket may contain negative value of tokens. 
+Sharing information between hosts can be implemented:
+- broadcasting. each host send data to all neighbors. but there is problem of how host discover each others. Applicable to small clusters
+- gossip protocol. 
+- distributed cache (common store). Redis.
+- master host. host send data only to master. master responses to them. master can be elected with consensus algorithm (RAFT, Paxos)
+Communication between host: tcp or udp 
+
