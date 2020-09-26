@@ -16,7 +16,7 @@ The system design interview is an open-ended conversation. You are expected to l
 You can use the following steps to guide the discussion. To help solidify this process, work through the System design interview questions with solutions section using the following steps.
 
 ##### Step 1: Outline use cases, constraints, and assumptions
-Gather requirements and scope the problem. Ask questions to clarify use cases and constraints. Discuss assumptions.
+Gather requirements and scope the problem. Ask questions to clarify use cases and constraints. Discuss assumptions. clarify functional(what service must do) and nonfunctional requirements (scalability, availability)
 
 - Who is going to use it?
 - How are they going to use it?
@@ -111,3 +111,26 @@ Sharing information between hosts can be implemented:
 - master host. host send data only to master. master responses to them. master can be elected with consensus algorithm (RAFT, Paxos)
 Communication between host: tcp or udp 
 
+
+#### Notification Service
+[solution_1](https://www.youtube.com/watch?v=bBTPZ9NdSk8)  
+##### Step 1: Outline use cases, constraints, and assumptions
+
+actors:
+- publisher. sent messages
+- subscriber. can subscribe for different types of messages
+
+use cases:
+- publisher create topic (optionally)
+- publisher sent message (endpoint publish(message, topic))
+- subscriber subscribe for topic ()
+
+##### Step 2: Create a high level design
+![high level design](notification_service_high_level_design.png)
+
+frontend service: 
+- process requests from publishers. 
+- stores metadata about topics and subscribers. 
+- optionally metadata store can be implemented as dedicated service.
+
+optional metadata store 
