@@ -128,6 +128,10 @@ use cases:
 functional requirenents:
 - subscriber can be unreachble for some period of time, so we should store messages to garanty delivering messages for each registered subscriber
 
+potential problems:
+- duplication of messages. can appear at publisher or on sender service due to network problems
+- what we should do if message cannot be deliverep to subscriber? Subscriber can define rules.
+
 ##### Step 2: Create a high level design
 ![high level design](notification_service_high_level_design.png)
 
@@ -151,8 +155,13 @@ metadata database:
 - redis can be used
 - must be distributed if there are millions of subscribers and many topics.
 
-messages storage:
-no relationship - RDBMS is not suitable.  we can use document oriented DB if messages are long, otherwise if messages are limited in size we can use key value storage. Also message queues is suitable. for example Apache Kafka
+messages storage:  
+has to store messages for several days to handle unavailability of subscribers. also should be fast and scalable.
+Choosing solution:
+- Can we use database? Yes
+- SQL or NoSQL? NoSql - there are no relationship
+- Which type of NoSql? We can use document oriented DB if messages are long, otherwise if messages are limited in size we can use key-value storage. Column Db also suitable. We can use Apache Cassandra (column DB), Amazon DynamoDB (key-value), Redis 
+- message queues is suitable. for example Apache Kafka, Amazon SQS.
 
 dead-letter queue:
 - storing messages that failed to send. because subscriber unreachble
