@@ -125,12 +125,38 @@ use cases:
 - publisher sent message (endpoint publish(message, topic))
 - subscriber subscribe for topic ()
 
+functional requirenents:
+- subscriber can be unreachble for some period of time, so we should store messages to garanty delivering messages for each registered subscriber
+
 ##### Step 2: Create a high level design
 ![high level design](notification_service_high_level_design.png)
 
 frontend service: 
 - process requests from publishers. 
 - stores metadata about topics and subscribers. 
-- optionally metadata store can be implemented as dedicated service.
+- optionally metadata storage can be implemented as dedicated service.
 
-optional metadata store 
+reverse proxy:
+- ssl termination
+- rate limiting
+- load balancing
+- etc
+
+(optional) metadata service:
+caching layer between frontend and persistent storage. introducing this service we simplify frontend service.  
+
+metadata database:
+- must be fust
+- low writes, many reads
+- redis can be used
+- must be distributed if there are millions of subscribers and many topics.
+
+messages storage:
+no relationship - RDBMS is not suitable.  we can use document oriented DB if messages are long, otherwise if messages are limited in size we can use key value storage. Also message queues is suitable. for example Apache Kafka
+
+dead-letter queue:
+- storing messages that failed to send. because subscriber unreachble
+
+senders:
+- pick message for given subscriber
+- send 
