@@ -2,7 +2,7 @@ Welcome to the wiki wiki!
 
 - DB
     - [transactions](databases/db_transactions.md.md)
-    - [partitioning](partitioning)
+    - [partitioning](databases/partitioning.md)
     - [replication](replication)
     - [MariaDB](MariaDB)
 
