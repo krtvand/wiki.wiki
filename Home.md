@@ -1,7 +1,7 @@
 Welcome to the wiki wiki!
 
 - DB
-    - [transactions](db_transactions)
+    - [transactions](databases/db_transactions.md.md)
     - [partitioning](partitioning)
     - [replication](replication)
     - [MariaDB](MariaDB)
@@ -18,6 +18,7 @@ Welcome to the wiki wiki!
   - [Docker](Docker)
   - [SOLID principles](solid)
   - [monitoring](monitoring)
+  - [asyncio](asyncio)
   
 - linux
   - [linux utils](linux_utils)
