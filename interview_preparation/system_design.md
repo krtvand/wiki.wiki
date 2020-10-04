@@ -3,7 +3,8 @@
 - Prep for the system design interview. [link](https://github.com/donnemartin/system-design-primer)
 - [LeetCode](https://leetcode.com/) questions, tasks from interviews
 - [System Design practice](https://tianpan.co/notes/2016-02-13-crack-the-system-design-interview)
-- [educative](https://www.educative.io/track/scalability-system-design-for-developers) good course with detail explanation of solutions 
+- [educative](https://www.educative.io/track/scalability-system-design-for-developers) good course with detail explanation of solutions
+- SOA vs Microservices (https://habr.com/ru/company/mailru/blog/342526/)
 
 keep in mind: _What makes it interesting, though, and sets it apart from a coding or an algorithms interview, is that whatever solution you come up with during the interview is just a side effect. What we actually care about is the thought process behind your design choices._ [source](https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/)
 
