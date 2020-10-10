@@ -1,0 +1,15 @@
+- Introducing EventStorming  Режим доступа : https://www.eventstorming.com/book/
+- Distributed systems Режим доступа : http://book.mixu.net/distsys/
+- Microservices Patterns /Chris Richardson. — MANNING, 2018. — 520
+- Building Microservices: Designing Fine-Grained Systems /Sam Newman. — O'Reilly Media, 2015. — 280
+- Monolith to Microservices /Sam Newman. — O'Reilly Media, 2019. — 200
+- Building Evolutionary Architectures: Support Constant Change /Neal Ford, Rebecca Parsons, Patrick Kua. — O'Reilly Media, 2017. — 190
+- Software Architect's Handbook: Become a successful software architect by implementing effective architecture concepts /Joseph Ingeno. — Packt Publishing, 2018. — 594
+- Kubernetes Patterns: Reusable Elements for Designing Cloud-Native Applications /Bilgin  Ibryam, Roland Huß. — O'Reilly Media, 2019. — 266
+- Patterns, Principles, and Practices of Domain-Driven Design /Scott Millett, Nick Tune. — Wrox, 2015. — 800
+- Implementing Domain-Driven Design /Vaughn Vernon. — Addison-Wesley Professional, 2013. — 656
+- Domain-Driven Design: Tackling Complexity in the Heart of Software /Eric Evans. — Addison-Wesley Professional, 2003. — 560
+- Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and  Maintainable Systems /Martin Kleppmann. — O'Reilly Media, 2017. — 616
+- Site Reliability Engineering /Edited by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall  Richard Murphy. — O'Reilly Media, 2015. — 400
+- The Site Reliability Workbook /Edited by Betsy Beyer, Niall Richard Murphy, David K.  Rensin, Kent Kawahara and Stephen Thorne. — O'Reilly Media, 2015. — 400
+- Mastering Distributed Tracing: Analyzing performance in microservices and complex  systems /Yuri Shkuro. — Packt Publishing, 2019. — 444

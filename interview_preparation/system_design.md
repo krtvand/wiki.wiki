@@ -169,4 +169,24 @@ dead-letter queue:
 
 senders:
 - pick message for given subscriber
-- send 
+- send
+
+
+#### Distributed Message Queue
+[solution_1](https://www.youtube.com/watch?v=iJLL-KPqBpM)
+##### Step 1: Outline use cases, constraints, and assumptions
+**functional requirements:**
+- send_message(queue_name, content)
+- receive_message(queue_name)
+
+**non-functional requirements:**
+scalabe
+highly available
+highly performant
+
+##### Step 2: Create a high level design
+![main components](distributed_message_queue_high_level_design.png)
+- load balancer
+- frontend. stateless service. It has functions of api gateway + server-side encryption/decryption for messages, Metadata service communication, request (messages) deduplication
+- backend
+- metadata service
