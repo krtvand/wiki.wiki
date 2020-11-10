@@ -1,3 +1,10 @@
+### sed
+Find and replace text within a file using sed command
+`sed -i 's/old-text/new-text/g' input.txt`
+The s is the substitute command of sed for find and replace. It tells sed to find all occurrences of ‘old-text’ and replace with ‘new-text’ in a file named input.txt
+`sed 's/word1/word2/g' input.file > output.file`
+make new file from input.file by replacing word1 to word2
+
 ### rsync
 [source](https://www.linuxtechi.com/rsync-command-examples-linux/)
 
