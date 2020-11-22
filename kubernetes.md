@@ -13,3 +13,6 @@ kubectl exec -it myapp-pod -- sh
 #### minikube build images with docker from cluster
 minikube docker-env
 eval $(minikube -p minikube docker-env)
+
+#### port forward
+kubectl port-forward service/otus-hw-service 80

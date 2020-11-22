@@ -78,3 +78,6 @@ $ nc localhost 2399
 Hello Server
 ```
 In the terminal where the server is running, your text files will appear seamlessly.
+
+### du
+du -sh /var - folder size

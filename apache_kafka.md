@@ -1,3 +1,6 @@
+### Difficulties
+- Rebalancing
+
 ###  Features
 - unlike other messaging systems, the **messages on a topic are not immediately removed after they are consumed**.  Instead, the configuration of each topic determines how much space the topic is permitted and how it is managed. Concept of making data expire is called as Cleanup. Its a Topic level configuration. It is important to restrict log segment to continue grow in size. [read more](https://medium.com/@sunny_81705/kafka-log-retention-and-cleanup-policies-c8d9cb7e09f8)
 - log retention. after specified period of time/log size logs will be compacted or deleted:
