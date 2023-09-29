@@ -16,3 +16,6 @@ eval $(minikube -p minikube docker-env)
 
 #### port forward
 kubectl port-forward service/otus-hw-service 80
+
+#### Getting a shell to a container
+kubectl exec --stdin --tty otus-hw-deployment-7c685d5d77-d5jn2 -- /bin/bash
