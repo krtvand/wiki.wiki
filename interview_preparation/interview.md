@@ -55,3 +55,9 @@ HTTPS (HTTP Secure) was introduced to ensure security. It uses symmetric encrypt
 
 ### CAP theorem
 The CAP theorem is a fundamental concept in distributed systems. It states that it's impossible to achieve all three of the following properties simultaneously: consistency, availability and partition tolerance. For instance, if your system must always be consistent, it can only provide high availability if there are no network partitions. This type of system is known as a CA system. One example of a CA system is Postgresql with just one master node.  
+
+### How to generate globally unique IDs?
+
+One of the most straightforward methods to generate IDs is to use a counter, such as an auto-increment ID from a database like PostgreSQL or MySQL. However, relying on a single counter can lead to a single point of failure and low availability. To overcome this issue, we can distribute the counter across multiple databases or "shards" to improve availability. However, this method does not guarantee the order of the generated IDs
+Another option is to use UUIDs, which provide a reliable way to obtain unique IDs. However, these IDs cannot be sorted by the time of creation.
+To obtain sortable IDs without relying on a single point of failure, we can create a distributed ID generator. We can achieve this by creating multiple services or "shards," each with its own counter and shard ID. These services will return a value that is composed of three parts: timestamp, shard ID, and the latest value from the counter. To request an ID for a specific user, the application can match the user ID to the corresponding shard ID. This approach ensures that we always get an increasing ID for the same user, which can be sorted by the timestamp of creation.
