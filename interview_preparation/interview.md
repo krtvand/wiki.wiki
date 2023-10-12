@@ -63,3 +63,10 @@ Another option is to use UUIDs, which provide a reliable way to obtain unique ID
 To obtain sortable IDs without relying on a single point of failure, we can create a distributed ID generator. We can achieve this by creating multiple services or "shards," each with its own counter and shard ID. These services will return a value that is composed of three parts: timestamp, shard ID, and the latest value from the counter. To request an ID for a specific user, the application can match the user ID to the corresponding shard ID. This approach ensures that we always get an increasing ID for the same user, which can be sorted by the timestamp of creation.
 
 refs: https://medium.com/@sandeep4.verma/system-design-distributed-global-unique-id-generation-d6a440cc8e5
+
+### How does Twitter work?
+I have read several articles about the architecture of Twitter. They describe services for creating users' timelines, as well as push and search services. Each service processes a user's tweet independently. When user writes twit, each service proces it independently:
+- The search service tokenizes the tweet to ensure fast search
+- While the push service sends the necessary notifications to mobile applications or through SMS.
+- The timeline service updates a precomputed list of the latest tweets for active users.
+Let's discuss the timeline service in more detail. For users, it is important to receive a list of the latest tweets quickly. Therefore, Twitter makes computations at the time the tweet comes in, rather than at the time the user requests their timeline.
