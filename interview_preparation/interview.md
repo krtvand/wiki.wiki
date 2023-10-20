@@ -70,3 +70,5 @@ I have read several articles about the architecture of Twitter. They describe se
 - While the push service sends the necessary notifications to mobile applications or through SMS.
 - The timeline service updates a precomputed list of the latest tweets for active users.
 Let's discuss the timeline service in more detail. For users, it is important to receive a list of the latest tweets quickly. Therefore, Twitter makes computations at the time the tweet comes in, rather than at the time the user requests their timeline.
+
+The main challenge in Twitter's architecture is that some users have an extremely large number of followers. This can result in delays in delivering tweets. As a result, replies to tweets may appear before the original tweets themselves.
