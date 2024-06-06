@@ -72,3 +72,8 @@ I have read several articles about the architecture of Twitter. They describe se
 Let's discuss the timeline service in more detail. For users, it is important to receive a list of the latest tweets quickly. Therefore, Twitter makes computations at the time the tweet comes in, rather than at the time the user requests their timeline.
 
 The main challenge in Twitter's architecture is that some users have an extremely large number of followers. This can result in delays in delivering tweets. As a result, replies to tweets may appear before the original tweets themselves.
+
+### What is SNI
+SNI (Server Name Indication) is an extension of the TLS protocol that allows a client to specify the domain name of the server it is trying to connect to.
+Whithout SNI we should have a separate IP address for each domain name. Or we can use a wildcard certificate for each domain like *.example.com and *.example.org. 
+https://nginx.org/en/docs/http/configuring_https_servers.html
