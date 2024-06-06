@@ -75,5 +75,8 @@ The main challenge in Twitter's architecture is that some users have an extremel
 
 ### What is SNI
 SNI (Server Name Indication) is an extension of the TLS protocol that allows a client to specify the domain name of the server it is trying to connect to.
+
 Whithout SNI we should have a separate IP address for each domain name. Or we can use a wildcard certificate for each domain like *.example.com and *.example.org. 
 https://nginx.org/en/docs/http/configuring_https_servers.html
+
+tags: #https, #sni, #tls, #ssl
