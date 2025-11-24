@@ -1,5 +1,8 @@
 ### [System design interview](system_design)
 
+#### Sources
+(Coding Interview University [334k stars])[https://github.com/jwasham/coding-interview-university?tab=readme-ov-file#final-review]
+
 ### Виды сортировок:
 https://habr.com/ru/post/188010/
 #### Нотация асимптотического роста
