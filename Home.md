@@ -11,8 +11,9 @@ Welcome to the wiki wiki!
     - [ETF](ETF)
     
 - interview preparation
-    - [start here](interview)
-    - [system_desygn](system_desygn)
+    - [start here](interview_preparation/interview.md)
+    - [system_design.md](interview_preparation/system_design.md)
+    - [conducting_interview.md](interview_preparation/conducting_interview.md)
     
 - development
   - [Docker](Docker)
